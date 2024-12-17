@@ -1,6 +1,4 @@
-# Publish the New Version of the Doc
-
-## Main Doc
+## Main Documentation
 
 1. Create a subfolder in `versioned_docs`. Follow the existing subfolder naming convention (`version-v1.x`).
 
@@ -32,7 +30,7 @@
         }
         ```
 
-## API Doc
+## API Documentation
 
 1. Duplicate the `dev-swagger.json` file in `API`. Rename the file using the existing convention (`v1.x-swagger.json`).
 
@@ -55,10 +53,10 @@
 
 ## Other Files
 
-1. Add the latest version to the `versions.json` file.
+- `versions.json` file: Add the latest doc version.
 
-1. Update the `index.js` file in `src` (path: `src` > `pages` > `index.js`).
+- `index.js` file in the `src` folder (path: `src` > `pages` > `index.js`): Update the doc version in the redirect rule.
 
     Example: `return <Redirect to={`${context.config.baseUrl}v1.4`} />;`
 
-1. Update the **File Location** section of the `README.md` file.
+- `README.md` file: Update the **File Location** section.
