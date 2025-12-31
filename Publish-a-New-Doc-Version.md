@@ -12,23 +12,27 @@
 
     - Under `versions`, update the values for `current` and add fields for the latest release.
 
-        Ensure that the latest release is marked `(latest)` and the version under development is marked `(dev)`.
+        Ensure that the latest release is marked `(Latest)` and the version under development is marked `(Dev)`.
 
         Example:
 
         ```
         versions: {
           current: {
-            label: 'v1.5 (dev)',
-            path: 'v1.5',
+            label: 'v1.8 (Dev)',
+            path: 'v1.8',
           },
-          "v1.4": {
-            label: 'v1.4 (latest)',
-            path: 'v1.4',
+          "v1.7": {
+            label: 'v1.7 (Latest)',
+            path: 'v1.7',
             banner: `none`
           },
         }
         ```
+
+    - Remove the earliest EOL version from the `versions` list. We only display the latest EOL version to minimize memory usage during the build process.
+    
+      > **Note**: Docusaurus recommends maintaining [fewer than 10 versions](https://docusaurus.io/docs/versioning#keep-the-number-of-versions-small).
 
 ## API Documentation
 
@@ -43,11 +47,11 @@
         Example:
 
         ```
-        "v1.4": {
-          specPath: "api/v1.4-swagger.json",
-          outputDir: "versioned_docs/version-v1.4/api", // No trailing slash
-          label: "v1.4",
-          baseUrl: "/v1.4/api", // Leading slash is important
+        "v1.7": {
+          specPath: "api/v1.7-swagger.json",
+          outputDir: "versioned_docs/version-v1.7/api", // No trailing slash
+          label: "v1.7",
+          baseUrl: "/v1.7/api", // Leading slash is important
         },       
         ```
 
