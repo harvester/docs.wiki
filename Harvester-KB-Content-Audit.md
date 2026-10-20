@@ -19,12 +19,12 @@ The following table lists Harvester knowledge base (KB) articles alongside produ
 | 2025/12/08 | [VM Network Slowness Due to GRO and GSO Offloading Issue](https://harvesterhci.io/kb/disable_gro_gso_offload) | Support TID | |
 | 2025/11/04 | [Kubernetes VolumeAttachment vs Longhorn VolumeAttachment](https://harvesterhci.io/kb/k8s-vs-longhorn-volumeattachment) | Rewrite and add to SUSE Virtualization doc | |
 | 2025/10/07 | [VM Data Consistency for External CSI Storage Backup with Velero](https://harvesterhci.io/kb/2025/10/07/velero-backup-filesystem-freeze) | Keep in Harvester KB | |
-| 2025/09/30 | [Setting up a common CPU model for virtual machine migration](https://harvesterhci.io/kb/setup_common_cpu_model_for_vm_live_migration) | Rewrite and add to SUSE Virtualization doc | |
+| 2025/09/30 | [Setting up a common CPU model for virtual machine migration](https://harvesterhci.io/kb/setup_common_cpu_model_for_vm_live_migration) | Rewrite and add to SUSE Virtualization doc | P1 (Linked from [CPU Model Selection](https://documentation.suse.com/cloudnative/virtualization/latest/en/virtual-machines/vm-resources/cpu-model-selection.html) |
 | 2025/09/16 | [How to create an SSH user for Harvester nodes](https://harvesterhci.io/kb/how_to_create_ssh_user) | Rewrite and add to SUSE Virtualization doc | Done (Jillian) |
 | 2025/09/08 | [Force Reschedule Non-Ready Virtual Machines During Node Outage](https://harvesterhci.io/kb/force_reschedule_non_ready_virtual_machines_during_node_outage) | Support TID | |
 | 2025/07/09 | [Handling Disks That Don't Appear in the Harveser GUI](https://harvesterhci.io/kb/handle_disks_without_wwns) | Move to Prime doc | |
 | 2025/05/26 | [External CSI Storage Backup and Restore With Velero](https://harvesterhci.io/kb/2025/05/26/velero-backup-restore) | Keep in Harvester KB | |
-| 2025/05/08 | [Using Pod Security Standards (PSS) in Harvester To Enforce Secure Workload Isolation](https://harvesterhci.io/kb/2025/05/08/using-pod-security-standard) | Rewrite and add to SUSE Virtualization doc | |
+| 2025/05/08 | [Using Pod Security Standards (PSS) in Harvester To Enforce Secure Workload Isolation](https://harvesterhci.io/kb/2025/05/08/using-pod-security-standard) | Rewrite and add to SUSE Virtualization doc | P1 (linked from [Cluster Pod Security Standards](https://documentation.suse.com/cloudnative/virtualization/latest/en/security-resilience/pod-security-standards.html) |
 | 2025/03/25 | [CVE-2025-1974: ingress-nginx admission controller RCE escalation](https://harvesterhci.io/kb/2025/03/25/cve-2025-1974) | TBD | |
 | 2025/03/14 | [Harvester ISO boot fails with SBAT error](https://harvesterhci.io/kb/iso_boot_fails_with_sbat_errror) | Support TID | |
 | 2024/11/28 | [KubeVirt Certificates Rotation](https://harvesterhci.io/kb/kubevirt_certificates_rotation) | Rewrite and add to SUSE Virtualization doc | |
