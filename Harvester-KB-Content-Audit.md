@@ -1,3 +1,9 @@
+The following table lists Harvester knowledge base (KB) articles alongside product management (PM) decisions and current documentation status.
+
+- PM conducted the initial assessment on July 23, 2026, and has not been updated since.
+- All CVE-related articles are currently marked `TBD` pending the development of a broader strategy for security content.
+- Migration of items marked `Move to Prime doc` is temporarily paused until the overall Prime documentation strategy is reevaluated.
+
 | Published | Title | PM Decision | Writer Notes |
 | :--- | :--- | :--- | :--- |
 | 2026/10/13 | [Using NetApp Storage on Harvester](https://harvesterhci.io/kb/install_netapp_trident_csi) | TBD | |
